@@ -34,11 +34,6 @@ class VentanaLogin:
         # Aquí puedes agregar la lógica para verificar el correo y la contraseña
         # if correo == ""
 
-if __name__ == "__main__":
-    ventana = tk.Tk()  # Crear una sola raíz.
-    app = VentanaLogin(ventana)  # Construir interfaz.
-    ventana.mainloop()
-    
         
 
         
